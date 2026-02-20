@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>ABC Medicose | Sector 135 Noida</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="hero">
+    <div class="container">
+        <h1>ABC Medicose</h1>
+        <p class="tagline">Reliable Healthcare Supplies in Sector 135, Noida</p>
+        <a class="btn-primary" href="#contact">Contact Us</a>
+    </div>
+</header>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>ABC Medicose is your trusted medical store in Sector 135, Noida. We offer medicines, wellness products, medical equipment, and quick, friendly service.</p>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Prescription Medications</li>
+            <li>OTC Health Products</li>
+            <li>Medical Supplies & Equipment</li>
+            <li>Health Consultation Support</li>
+        </ul>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>📍 Sector 135, Noida, Uttar Pradesh, India</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ abcmedicose@example.com</p>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 ABC Medicose — All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
